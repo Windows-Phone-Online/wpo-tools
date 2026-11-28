@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../Devices/WPO.Devices.Lumia1520/WPO.Devices.Lumia1520.csproj" />
+    <ProjectReference Include="../Devices/WPO.Devices.Lumia520/WPO.Devices.Lumia520.csproj" />
+    <ProjectReference Include="../Devices/WPO.Devices.Lumia638/WPO.Devices.Lumia638.csproj" />
+    <ProjectReference Include="../WPO.Windows/WPO.Windows.csproj" />
+  </ItemGroup>
+</Project>

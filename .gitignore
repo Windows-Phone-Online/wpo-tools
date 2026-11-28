@@ -1,0 +1,11 @@
+﻿artifacts/
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.log
+*.img
+*.ffu
+*.bin
+*.efi

@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType></PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../WPO.Core/WPO.Core.csproj" />
+    <ProjectReference Include="../../WPO.Boot/WPO.Boot.csproj" />
+    <ProjectReference Include="../../WPO.Linux/WPO.Linux.csproj" />
+    <ProjectReference Include="../../WPO.Servicing/WPO.Servicing.csproj" />
+  </ItemGroup>
+</Project>

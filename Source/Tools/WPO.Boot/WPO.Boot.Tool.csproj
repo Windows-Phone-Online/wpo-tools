@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>WPO-Boot</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../WPO.Boot/WPO.Boot.csproj" />
+    <ProjectReference Include="../../WPO.CommandLine/WPO.CommandLine.csproj" />
+  </ItemGroup>
+</Project>

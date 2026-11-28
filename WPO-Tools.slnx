@@ -1,0 +1,29 @@
+<Solution>
+  <Folder Name="/Libraries/">
+    <Project Path="Source/WPO.Boot/WPO.Boot.csproj" />
+    <Project Path="Source/WPO.Linux/WPO.Linux.csproj" />
+    <Project Path="Source/WPO.Backup/WPO.Backup.csproj" />
+    <Project Path="Source/WPO.CommandLine/WPO.CommandLine.csproj" />
+    <Project Path="Source/WPO.Firmware/WPO.Firmware.csproj" />
+    <Project Path="Source/WPO.Servicing/WPO.Servicing.csproj" />
+  </Folder>
+  <Folder Name="/Devices and transports/">
+    <Project Path="Source/Devices/WPO.Devices.Lumia1520/WPO.Devices.Lumia1520.csproj" />
+    <Project Path="Source/Devices/WPO.Devices.Lumia520/WPO.Devices.Lumia520.csproj" />
+    <Project Path="Source/Devices/WPO.Devices.Lumia638/WPO.Devices.Lumia638.csproj" />
+    <Project Path="Source/WPO.Core/WPO.Core.csproj" />
+    <Project Path="Source/WPO.Windows/WPO.Windows.csproj" />
+  </Folder>
+  <Folder Name="/Applications/">
+    <Project Path="Source/Tools/WPO.Boot/WPO.Boot.Tool.csproj" />
+    <Project Path="Source/Tools/WPO.Linux/WPO.Linux.Tool.csproj" />
+    <Project Path="Source/Apps/WPO.Suite/WPO.Suite.csproj" />
+    <Project Path="Source/Tools/WPO.Backup/WPO.Backup.Tool.csproj" />
+    <Project Path="Source/Tools/WPO.Device/WPO.Device.Tool.csproj" />
+    <Project Path="Source/Tools/WPO.Firmware/WPO.Firmware.Tool.csproj" />
+    <Project Path="Source/Tools/WPO.Flash/WPO.Flash.Tool.csproj" />
+  </Folder>
+  <Folder Name="/Diagnostics/">
+    <Project Path="Source/Tools/WPO.SelfTest/WPO.SelfTest.csproj" />
+  </Folder>
+</Solution>

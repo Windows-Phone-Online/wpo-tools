@@ -1,0 +1,96 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="using:WPO.Suite"
+        x:Class="WPO.Suite.MainWindow"
+        Title="WPO Suite" Icon="/Assets/icon.ico" Width="840" Height="660" MinWidth="540" MinHeight="420"
+        FontFamily="avares://Avalonia.Fonts.Inter/Assets#Inter"
+        WindowStartupLocation="CenterScreen">
+    <Window.Styles>
+        <Style Selector="TextBlock.secondary">
+            <Setter Property="Opacity" Value="0.80" />
+        </Style>
+        <Style Selector="TextBlock.heading">
+            <Setter Property="FontSize" Value="22" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+            <Setter Property="TextWrapping" Value="Wrap" />
+        </Style>
+    </Window.Styles>
+    <Grid RowDefinitions="Auto,*">
+        <Border Background="#143B42" Padding="28,16">
+            <Grid ColumnDefinitions="*,Auto">
+                <StackPanel Orientation="Horizontal" Spacing="10" VerticalAlignment="Center">
+                    <Image Source="/Assets/icon.png" Width="22" Height="22" VerticalAlignment="Center" />
+                    <TextBlock FontSize="19" FontWeight="SemiBold" Foreground="White" VerticalAlignment="Center" Text="WPO Suite" />
+                </StackPanel>
+                <TextBlock Grid.Column="1" VerticalAlignment="Center"
+                           Foreground="#C5DBD9" Text="WindowsPhoneOnline.com" />
+            </Grid>
+        </Border>
+        <ScrollViewer Grid.Row="1" HorizontalScrollBarVisibility="Disabled">
+            <StackPanel Margin="28,24,28,32" Spacing="18">
+                <StackPanel Spacing="5">
+                    <TextBlock FontSize="32" FontWeight="SemiBold" Text="Device inspection" />
+                    <TextBlock Classes="secondary" TextWrapping="Wrap"
+                               Text="Choose a factory FFU, primary GPT, capture folder, Linux boot image, EFIESP image, or boot observation." />
+                </StackPanel>
+                <WrapPanel x:Name="Actions" Orientation="Horizontal">
+                    <Button Content="Open factory FFU…" Margin="0,0,10,4" Padding="16,9"
+                            Click="OpenFirmware" AutomationProperties.AutomationId="OpenFirmware" />
+                    <Button Content="Open primary GPT…" Margin="0,0,10,4" Padding="16,9"
+                            Click="OpenGpt" AutomationProperties.AutomationId="OpenGpt" />
+                    <Button Content="Verify capture…" Margin="0,0,10,4" Padding="16,9"
+                            Click="OpenCapture" AutomationProperties.AutomationId="OpenCapture" />
+                    <Button Content="Open Linux boot.img…" Margin="0,0,10,4" Padding="16,9"
+                            Click="OpenBootImage" AutomationProperties.AutomationId="OpenBootImage" />
+                    <Button Content="Inspect EFIESP…" Margin="0,0,10,4" Padding="16,9"
+                            Click="OpenEfiesp" AutomationProperties.AutomationId="OpenEfiesp" />
+                    <Button Content="Open boot observation…" Margin="0,0,10,4" Padding="16,9"
+                            Click="OpenBoot" AutomationProperties.AutomationId="OpenBoot" />
+                    <Button x:Name="DeviceButton" Content="Read USB device" Margin="0,0,0,4" Padding="16,9"
+                            Click="ReadDevice" AutomationProperties.AutomationId="ReadDevice" />
+                </WrapPanel>
+                <TextBlock x:Name="PlatformNote" IsVisible="False" Classes="secondary"
+                           Text="USB device information is currently available on Windows." TextWrapping="Wrap" />
+                <Border x:Name="Output" IsVisible="False" BorderThickness="0,1,0,0"
+                        BorderBrush="{DynamicResource SystemControlForegroundBaseLowBrush}" Padding="0,18,0,0">
+                    <StackPanel Spacing="12">
+                        <TextBlock x:Name="ReportTitle" Classes="heading" />
+                        <SelectableTextBlock x:Name="FileNameLabel" FontWeight="SemiBold" TextWrapping="Wrap" />
+                        <TextBlock x:Name="ReportStatus" TextWrapping="Wrap" AutomationProperties.LiveSetting="Polite" />
+                        <ProgressBar x:Name="BusyIndicator" IsVisible="False" IsIndeterminate="True" Height="4"
+                                     AutomationProperties.Name="Inspecting file" />
+                        <ItemsControl x:Name="ReportFields">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate x:DataType="local:ReportField">
+                                    <Grid ColumnDefinitions="156,*" Margin="0,5">
+                                        <TextBlock Classes="secondary" Text="{Binding Label}" TextWrapping="Wrap" />
+                                        <SelectableTextBlock Grid.Column="1" Text="{Binding Value}" TextWrapping="Wrap" />
+                                    </Grid>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                        <StackPanel x:Name="PartitionSection" IsVisible="False" Spacing="6">
+                            <TextBlock Classes="heading" Text="Partitions" />
+                            <Grid ColumnDefinitions="2*,*,*" Margin="0,6">
+                                <TextBlock Classes="secondary" Text="Name" />
+                                <TextBlock Classes="secondary" Text="First sector" Grid.Column="1" TextAlignment="Right" />
+                                <TextBlock Classes="secondary" Text="Last sector" Grid.Column="2" TextAlignment="Right" />
+                            </Grid>
+                            <ItemsControl x:Name="PartitionRows">
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate x:DataType="local:PartitionRow">
+                                        <Grid ColumnDefinitions="2*,*,*" Margin="0,3">
+                                            <SelectableTextBlock Text="{Binding Name}" TextWrapping="Wrap" />
+                                            <SelectableTextBlock Text="{Binding First}" Grid.Column="1" TextAlignment="Right" />
+                                            <SelectableTextBlock Text="{Binding Last}" Grid.Column="2" TextAlignment="Right" />
+                                        </Grid>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+                        </StackPanel>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Window>

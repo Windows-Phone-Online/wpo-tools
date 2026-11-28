@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <AssemblyAttribute Include="System.Runtime.Versioning.SupportedOSPlatformAttribute">
+      <_Parameter1>windows</_Parameter1>
+    </AssemblyAttribute>
+    <ProjectReference Include="../WPO.Core/WPO.Core.csproj" />
+    <PackageReference Include="System.Management" Version="11.0.0-rc.3.26522.148" />
+  </ItemGroup>
+</Project>
+

@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../WPO.Backup/WPO.Backup.csproj" />
+    <ProjectReference Include="../WPO.Firmware/WPO.Firmware.csproj" />
+    <ProjectReference Include="../WPO.Linux/WPO.Linux.csproj" />
+    <ProjectReference Include="../WPO.Servicing/WPO.Servicing.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>WPO-Backup</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../WPO.Backup/WPO.Backup.csproj" />
+    <ProjectReference Include="../../WPO.Boot/WPO.Boot.csproj" />
+    <ProjectReference Include="../../WPO.CommandLine/WPO.CommandLine.csproj" />
+    <ProjectReference Include="../../WPO.Servicing/WPO.Servicing.csproj" />
+  </ItemGroup>
+</Project>

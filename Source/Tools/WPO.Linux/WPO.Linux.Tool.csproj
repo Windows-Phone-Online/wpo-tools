@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>WPO-Linux</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../WPO.Boot/WPO.Boot.csproj" />
+    <ProjectReference Include="../../WPO.CommandLine/WPO.CommandLine.csproj" />
+    <ProjectReference Include="../../WPO.Linux/WPO.Linux.csproj" />
+    <ProjectReference Include="../../WPO.Servicing/WPO.Servicing.csproj" />
+    <ProjectReference Include="../../Devices/WPO.Devices.Lumia1520/WPO.Devices.Lumia1520.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../WPO.Core/WPO.Core.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,118 @@
+[
+  {
+    "Hex": "0x01",
+    "HostName": "SioId"
+  },
+  {
+    "Hex": "0x02",
+    "HostName": "SioFlash"
+  },
+  {
+    "Hex": "0x03",
+    "HostName": "SioAck"
+  },
+  {
+    "Hex": "0x04",
+    "HostName": "SioNack"
+  },
+  {
+    "Hex": "0x05",
+    "HostName": "SioLog"
+  },
+  {
+    "Hex": "0x06",
+    "HostName": "SioErr"
+  },
+  {
+    "Hex": "0x07",
+    "HostName": "SioSkip"
+  },
+  {
+    "Hex": "0x08",
+    "HostName": "SioReset"
+  },
+  {
+    "Hex": "0x09",
+    "HostName": "SioFile"
+  },
+  {
+    "Hex": "0x0A",
+    "HostName": "SioReboot"
+  },
+  {
+    "Hex": "0x0B",
+    "HostName": "SioMassStorage"
+  },
+  {
+    "Hex": "0x0C",
+    "HostName": "SioGetDiskInfo"
+  },
+  {
+    "Hex": "0x0D",
+    "HostName": "SioReadDisk"
+  },
+  {
+    "Hex": "0x0E",
+    "HostName": "SioWriteDisk"
+  },
+  {
+    "Hex": "0x0F",
+    "HostName": "SioClearIdOverride"
+  },
+  {
+    "Hex": "0x10",
+    "HostName": "SioWim"
+  },
+  {
+    "Hex": "0x11",
+    "HostName": "SioSerialNumber"
+  },
+  {
+    "Hex": "0x12",
+    "HostName": "SioExternalWim"
+  },
+  {
+    "Hex": "0x13",
+    "HostName": "SioSetBootMode"
+  },
+  {
+    "Hex": "0x14",
+    "HostName": "SioFastFlash"
+  },
+  {
+    "Hex": "0x15",
+    "HostName": "SioDeviceParams"
+  },
+  {
+    "Hex": "0x16",
+    "HostName": "SioDeviceVersion"
+  },
+  {
+    "Hex": "0x17",
+    "HostName": "SioQueryForCmd"
+  },
+  {
+    "Hex": "0x18",
+    "HostName": "SioGetUpdateLogs"
+  },
+  {
+    "Hex": "0x19",
+    "HostName": "SioQueryDeviceUnlockId"
+  },
+  {
+    "Hex": "0x1A",
+    "HostName": "SioRelockDeviceUnlockId"
+  },
+  {
+    "Hex": "0x1B",
+    "HostName": "SioQueryUnlockTokenFiles"
+  },
+  {
+    "Hex": "0x1C",
+    "HostName": "SioWriteUnlockTokenFile"
+  },
+  {
+    "Hex": "0x1D",
+    "HostName": "SioQueryBitlockerState"
+  }
+]

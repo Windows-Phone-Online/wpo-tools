@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>WPO-Flash</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../WPO.CommandLine/WPO.CommandLine.csproj" />
+    <ProjectReference Include="../../WPO.Servicing/WPO.Servicing.csproj" />
+  </ItemGroup>
+</Project>
