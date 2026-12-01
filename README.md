@@ -129,11 +129,11 @@ dotnet run --project Source/Apps/WPO.Suite -c Release
 
 ## 7. Companion Repositories
 
-- Operating system: [LUMOS](https://github.com/Open-System-Query/LUMOS)
-- Bootloader: [WPO-Bootloader](https://github.com/Windows-Phone-Online/WPO-Bootloader)
-- Shared Linux early userspace: [WPO-Linux-Core](https://github.com/Windows-Phone-Online/WPO-Linux-Core)
-- Cross-platform builder: [WPO-Builder](https://github.com/Windows-Phone-Online/WPO-Builder)
-- Reference device BSP: [WPO-Device-Nokia-Lumia-1520](https://github.com/Windows-Phone-Online/WPO-Device-Nokia-Lumia-1520)
+- Operating system: [LUMOS](https://github.com/Open-System-Query/lumos)
+- Bootloader: [WPO-Bootloader](https://github.com/Windows-Phone-Online/wpo-bootloader)
+- Shared Linux early userspace: [WPO-Linux-Core](https://github.com/Windows-Phone-Online/wpo-linux-core)
+- Cross-platform builder: [WPO-Builder](https://github.com/Windows-Phone-Online/wpo-builder)
+- Reference device BSP: [WPO-Device-Nokia-Lumia-1520](https://github.com/Windows-Phone-Online/wpo-device-nokia-lumia-1520)
 
 ---
 
